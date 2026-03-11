@@ -1,0 +1,32 @@
+{
+  "version": "3.112.36406.0",
+  "course_id": "6KofXUuIkn3",
+  "title": "IEP Planning Simulation",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Intro Scene"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6Lnz8zNhyx8",
+      "title": "IEP Planning Simulation",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "5j5xBtYRea0",
+      "title": "Intro Slide",
+      "scene_index": "1.2"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 1220,
+    "height": 658
+  },
+  "stage": {
+    "width": 960,
+    "height": 540
+  }
+}
